@@ -285,11 +285,11 @@
     "emacs-release-snapshot": {
       "flake": false,
       "locked": {
-        "lastModified": 1795261678,
-        "narHash": "sha256-pbiRvfyD6hv6nxgNaPXNdtHmxbbxRJX+pvBGXBGhd/w=",
+        "lastModified": 1796429159,
+        "narHash": "sha256-/VkizCXm6kbHS8A4J5F6/kW6oyUoDEmX+PTZAju5MuU=",
         "owner": "emacs-mirror",
         "repo": "emacs",
-        "rev": "4d30a840436ca92cde9a6fed3fbdb4c084ba9198",
+        "rev": "084d9a516f3709a2384902f51d9c580a1fa314e5",
         "type": "github"
       },
       "original": {
@@ -302,11 +302,11 @@
     "emacs-snapshot": {
       "flake": false,
       "locked": {
-        "lastModified": 1795267503,
-        "narHash": "sha256-WWa34OksM0tdO3KHp+f1a4BOJ2nMQ7aX+GMUK6u9I2g=",
+        "lastModified": 1796498480,
+        "narHash": "sha256-Kaj8a2rqTmzgUnm0Aa9uL23DGgr69pZzIxCCw4ec22o=",
         "owner": "emacs-mirror",
         "repo": "emacs",
-        "rev": "aaa70b935a2222725dd048e4429f099ced9c0605",
+        "rev": "d911017dd9dc30d966feb73092eed2945a8d55ea",
         "type": "github"
       },
       "original": {
