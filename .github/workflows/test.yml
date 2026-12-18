@@ -51,7 +51,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: nixbuild/nix-quick-install-action@v36
-      - uses: cachix/cachix-action@v17
+      - uses: cachix/cachix-action@v18
         with:
           name: emacs-ci
           signingKey: '${{ secrets.CACHIX_SIGNING_KEY }}'
